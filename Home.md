@@ -1,1 +1,2 @@
-Welcome to the pokegodot wiki!
+# Pokegodot
+A Pokemon Essentials-like template for Godot projects
